@@ -8,4 +8,4 @@
 * corre en Windows, macOS y Linux, y permite integrar componentes en C o C++.
 ## Para que se usa?
 ### IA, ciencia de datos y biotecnología: 
-*NumPy, pandas, Matplotlib, PyTorch, TensorFlow, Keras, JAX o Biopython (usado en proyectos como AlphaFold o vigilancia genómica).
+* NumPy, pandas, Matplotlib, PyTorch, TensorFlow, Keras, JAX o Biopython (usado en proyectos como AlphaFold o vigilancia genómica).
